@@ -1,0 +1,13 @@
+{
+  "train_days": "0-20",
+  "test_days": "21-27",
+  "train_rows": 89208,
+  "test_rows": 29736,
+  "mae_model": 8.252,
+  "mae_baseline_last30": 12.239,
+  "mae_baseline_same_time_mean": 8.556,
+  "r2_model": 0.725,
+  "r2_baseline_last30": 0.376,
+  "r2_baseline_same_time_mean": 0.696,
+  "note": "Trained and tested on SIMULATED order history: this does not establish real-world accuracy."
+}

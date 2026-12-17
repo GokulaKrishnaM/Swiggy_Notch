@@ -1,0 +1,73 @@
+outlet_id,name,brand,area,n_dishes,total_rating_count,avg_rating,capacity,rho
+O001,A2B - Adyar Ananda Bhavan,A2B,Chromepet,20,5202,4.42,24,0.474
+O002,A2B - Adyar Ananda Bhavan,A2B,Nanganallur,15,1726,4.52,20,0.673
+O003,A2B - Adyar Ananda Bhavan,A2B,Pammal,20,5107,4.53,25,0.722
+O004,A2B - Adyar Ananda Bhavan,A2B,Perambur,20,4243,4.38,25,0.867
+O005,Andhra Gunpowder,Andhra Gunpowder,Arekere,19,1340,4.56,19,0.443
+O006,Andhra Gunpowder,Andhra Gunpowder,Bhaikadai,39,3845,4.51,24,0.688
+O007,Anjappar,Anjappar,Poonamallee,35,3688,4.2,26,0.822
+O008,Arusuvai Cafe,Arusuvai Cafe,Navalur,140,8511,4.36,32,0.666
+O009,Behrouz Biryani,Behrouz Biryani,Poonamallee,42,196,4.47,27,0.433
+O010,Bhavyam Veg,Bhavyam Veg,Anna Nagar,188,15071,4.6,33,0.647
+O011,Big Bowl,Big Bowl,Chromepet,21,859,4.08,25,0.416
+O012,Burger King,Burger King,Chromepet,104,4186,4.36,33,0.563
+O013,Burger King,Burger King,Kancheepuram,113,3491,4.28,32,0.393
+O014,Burger King,Burger King,Perambur,112,5921,4.22,34,0.853
+O015,Cafe Coffee Day,Cafe Coffee Day,Egattur,33,443,4.32,27,0.351
+O016,CakeZone Patisserie,CakeZone,Siruseri,17,117,4.3,21,0.328
+O017,Chinese Wok,Chinese Wok,Chromepet,22,497,3.99,24,0.524
+O018,Chinese Wok,Chinese Wok,Porur,22,129,4.11,22,0.398
+O019,Chinese Wok,Chinese Wok,Velachery,25,895,4.05,26,0.633
+O020,Copper Kitchen,Copper Kitchen,Chromepet,50,6076,4.15,28,0.679
+O021,Dindigul Thalappakatti - Since 1957,Dindigul Thalappakatti,Poonamallee,131,2146,4.26,32,0.486
+O022,Domino's Pizza,Domino's Pizza,Aerohub,125,186,4.56,31,0.346
+O023,Dou,Dou,Nungambakkam,91,290,4.56,33,0.198
+O024,Faasos' Signature Wraps & Rolls,Faasos,Navalur,74,96,4.1,29,0.176
+O025,"Faasos - Wraps, Rolls & Shawarma",Faasos,Poonamallee,82,911,4.48,29,0.287
+O026,French Loaf,French Loaf,Anna Nagar,19,824,4.36,22,0.32
+O027,Home Plate by EatFit,Home Plate by EatFit,Muthamzhil Nagar,30,49,3.8,26,0.324
+O028,Hot Breads,Hot Breads,Kilpauk,44,3423,4.64,28,0.439
+O029,Hot Breads,Hot Breads,Medavakkam,34,2347,4.63,27,0.504
+O030,House of Idlies,House of Idlies,Thyagaraya Nagar,160,11483,4.42,34,1.344
+O031,HRX by EatFit,HRX by EatFit,Muthamzhil Nagar,52,595,4.45,32,0.389
+O032,ITC Master Chef Creations,ITC Master Chef Creations,Pallavaram,140,1208,4.36,32,0.691
+O033,KFC,KFC,Chromepet,126,891,4.08,31,0.334
+O034,KFC,KFC,Poonamallee,113,9139,4.38,30,0.704
+O035,LunchBox - Meals and Thalis,LunchBox,Navalur,127,4008,4.43,34,0.445
+O036,LunchBox - Meals and Thalis,LunchBox,Poonamallee,53,964,4.39,30,0.43
+O037,McDonald's Gourmet Burger Collection,McDonald's,Karapakkam,50,562,4.36,28,0.62
+O038,McDonald's Gourmet Burger Collection,McDonald's,Poonamallee,50,669,4.73,26,0.23
+O039,McDonald's,McDonald's,Anna Nagar,315,17594,4.34,35,1.034
+O040,McDonald's,McDonald's,Nazarathpettai,316,16608,4.29,38,0.945
+O041,McDonald's,McDonald's,Nehru Nagar,295,16629,4.26,38,0.678
+O042,Meat and Eat,Meat and Eat,Poonamallee,90,880,3.84,32,0.271
+O043,NIC Ice Creams,NIC Ice Creams,Chromepet,15,472,4.46,20,0.441
+O044,Olio - The Wood Fired Pizzeria,Olio - The Wood Fired Pizzeria,Keelkattalai,58,1017,4.06,29,0.403
+O045,Oven Story Pizza,Oven Story Pizza,Tondiarpet,66,358,4.36,29,0.445
+O046,Perambur Sri Annapoorani,Perambur Sri Annapoorani,Perambur,44,3255,4.27,28,0.63
+O047,Pizza Hut,Pizza Hut,Chromepet,62,2509,3.96,31,1.127
+O048,Pizza Hut,Pizza Hut,Guindy Kathipara Bridge,58,1407,4.16,29,0.482
+O049,Pizza Hut,Pizza Hut,Pidarithangal,62,314,4.29,30,0.263
+O050,Pizza Hut,Pizza Hut,Ramapuram,52,4601,4.18,28,0.718
+O051,Popeyes,Popeyes,Aerohub East Mall,64,1002,4.52,30,0.542
+O052,Priyas - Pure Veg,Priyas - Pure Veg,Kodungaiyur,59,8910,4.47,30,1.31
+O053,Ranga Sai Andhra Tiffins,Ranga Sai Andhra Tiffins,Navalur,28,8589,3.88,22,1.055
+O054,Ratna Cafe (Estd.1948),Ratna Cafe (Estd.1948),Kilpauk,188,11463,4.37,34,0.922
+O055,Salem RR Biriyani Unavagam,Salem RR Biriyani Unavagam,Chromepet,123,5413,3.96,31,1.239
+O056,Sandy's Chocolate Laboratory,Sandy's Chocolate Laboratory,Nungambakkam,101,6069,4.57,30,0.439
+O057,Sangeetha's Desi Mane - Annanagar,Sangeetha's Desi Mane - Annanagar,Anna Nagar,272,13739,4.64,36,0.641
+O058,Sangeetha Veg Restaurant,Sangeetha Veg Restaurant,Perambur,149,22616,4.64,36,0.63
+O059,Sangeetha Veg Restaurant,Sangeetha Veg Restaurant,Poonamallee,346,20258,4.46,36,0.764
+O060,Seoul Burgers & Shakes,Seoul Burgers & Shakes,Thoraipakkam,36,89,4.16,28,0.178
+O061,Sree Vishnu Bhavan,Sree Vishnu Bhavan,Chennai (area not given),61,11278,4.4,25,1.027
+O062,Sri Ganga veg restaurant,Sri Ganga veg restaurant,Perambur,77,1693,4.46,29,0.503
+O063,Sri Sindhu Bhavan,Sri Sindhu Bhavan,Perambur,58,9017,4.36,29,0.423
+O064,Ss Hyderabad Biryani,Ss Hyderabad Biryani,Sriperumbudur,304,1220,4.56,38,0.343
+O065,Subway,Subway,Aerohub,20,139,4.32,25,0.383
+O066,Subway,Subway,Thirumazhisai,20,318,4.58,25,0.554
+O067,The Biryani Life,The Biryani Life,Poonamallee,31,418,3.42,25,0.93
+O068,The Good Bowl,The Good Bowl,Chromepet,72,1342,4.44,29,1.685
+O069,The Good Bowl,The Good Bowl,Poonamallee,37,735,4.43,28,0.551
+O070,Veg Meals by Lunchbox,LunchBox,Navalur,70,291,4.19,29,0.262
+O071,Wow! China,Wow! China,Chromepet,79,5052,3.75,28,0.29
+O072,Wow! Momo,Wow! Momo,Thandalam,81,731,4.19,28,0.519

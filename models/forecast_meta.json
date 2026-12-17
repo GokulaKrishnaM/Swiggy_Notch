@@ -1,0 +1,25 @@
+{
+  "sklearn": "1.9.1",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "python": "3.12.3",
+  "features": [
+    "w0",
+    "w1",
+    "w2",
+    "w3",
+    "sum2",
+    "sum4",
+    "hour",
+    "hsin",
+    "hcos",
+    "dow",
+    "weekend",
+    "rain",
+    "event",
+    "capacity",
+    "rho"
+  ],
+  "seed": 42,
+  "trained_at": "2026-12-16T03:29:12+00:00"
+}

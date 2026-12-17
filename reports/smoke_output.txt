@@ -1,0 +1,40 @@
+PASS GET /health
+PASS coordinate mode reported
+PASS GET /areas
+PASS GET /forecast/metrics
+PASS POST /demo/start
+PASS GET /outlets
+PASS lunch rush overloads some outlets
+PASS GET /outlets?limit=3
+PASS GET /outlets/{id}/menu
+PASS GET /dishes/search
+PASS GET /outlets/{id}/queue
+PASS POST /recommend returns safe alternatives
+PASS POST /feedback accept
+PASS duplicate accept rejected (409)
+PASS POST /feedback reject
+PASS repeat reject rejected (409)
+PASS exactly two orders placed
+PASS metrics counted once
+PASS POST /orders idempotent
+PASS unknown request -> 404
+PASS bad input -> 422
+PASS POST /monitor/sessions
+PASS monitor: restaurant identified
+PASS monitor: congestion + ML demand labelled
+PASS monitor: recommendation present
+PASS monitor: identical screen not reprocessed
+PASS monitor: unknown restaurant reported
+PASS monitor: screenshot field rejected
+PASS monitor: stop session
+PASS monitor: stopped session refuses observations
+PASS monitor: session is not a food order
+PASS GET /weather (off by default)
+PASS POST /weather/scenario
+PASS GET /weather/{area} in scenario
+PASS heavy rain does not reduce overload
+PASS DELETE /weather/scenario
+PASS unknown outlet -> 404
+PASS server log has no warnings, errors or tracebacks
+
+38/38 checks passed

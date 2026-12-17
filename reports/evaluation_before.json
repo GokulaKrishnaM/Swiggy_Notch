@@ -1,0 +1,40 @@
+{
+  "without": {
+    "orders": 4878,
+    "avg_delivery_min": 55.2,
+    "p90_delivery_min": 103.4,
+    "late_over_45_pct": 50.9,
+    "avg_rider_wait_min": 20.9,
+    "avg_kitchen_wait_min": 17.3,
+    "overload_events": 1512
+  },
+  "with_system": {
+    "orders": 4878,
+    "avg_delivery_min": 39.9,
+    "p90_delivery_min": 56.2,
+    "late_over_45_pct": 39.0,
+    "avg_rider_wait_min": 6.9,
+    "avg_kitchen_wait_min": 3.3,
+    "overload_events": 810
+  },
+  "switch_rate_pct": 10.5,
+  "suggestions": {
+    "requests": 4878,
+    "suggested": 1105,
+    "accepted": 511,
+    "rejected": 594,
+    "est_saved_min": 0.0
+  },
+  "queue": {
+    "fifo": {
+      "avg_rider_wait": 42.1,
+      "avg_food_wait": 0.0,
+      "avg_pickup_delay": 51.16
+    },
+    "priority": {
+      "avg_rider_wait": 45.37,
+      "avg_food_wait": 0.0,
+      "avg_pickup_delay": 54.43
+    }
+  }
+}
