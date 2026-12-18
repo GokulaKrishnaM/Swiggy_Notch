@@ -1,0 +1,13 @@
+# Pinned to the versions the model, tests and evaluation were produced with (Python 3.12).
+# The forecast model is tied to the scikit-learn version: if you change it, run `python scripts/build_all.py`.
+fastapi==0.168.1
+uvicorn==0.57.0
+pydantic==2.14.4
+starlette==1.10.0
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+httpx==0.29.0
+pytest==9.2.0

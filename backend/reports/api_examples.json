@@ -1,0 +1,306 @@
+{
+ "health": {
+  "status": 200,
+  "body": {
+   "status": "ok",
+   "outlets": 72,
+   "dishes": 6267,
+   "forecast_model": true,
+   "clock": "11:00",
+   "orders_placed": 0,
+   "coordinate_mode": "synthetic",
+   "model_error": null,
+   "app_env": "dev"
+  }
+ },
+ "demo_start": {
+  "status": 200,
+  "body": {
+   "clock": "11:00",
+   "stream_orders": 3499,
+   "spiked_outlets": [
+    "O068",
+    "O030",
+    "O052",
+    "..."
+   ]
+  }
+ },
+ "demo_advance": {
+  "status": 200,
+  "body": {
+   "clock": "13:25",
+   "orders_added": 119,
+   "overloaded": 25,
+   "worst": [
+    {
+     "outlet_id": "O068",
+     "name": "The Good Bowl",
+     "area": "Chromepet",
+     "capacity": 29,
+     "load": 7.92,
+     "status": "overloaded",
+     "pending_weight": 324.7,
+     "forecast30": 134.5,
+     "kitchen_wait_min": 153.0
+    }
+   ]
+  }
+ },
+ "outlets": {
+  "status": 200,
+  "body": [
+   {
+    "outlet_id": "O068",
+    "name": "The Good Bowl",
+    "area": "Chromepet",
+    "capacity": 29,
+    "load": 7.92,
+    "status": "overloaded",
+    "pending_weight": 324.7,
+    "forecast30": 134.5,
+    "kitchen_wait_min": 153.0
+   },
+   {
+    "outlet_id": "O030",
+    "name": "House of Idlies",
+    "area": "Thyagaraya Nagar",
+    "capacity": 34,
+    "load": 5.23,
+    "status": "overloaded",
+    "pending_weight": 220.7,
+    "forecast30": 134.9,
+    "kitchen_wait_min": 91.1
+   }
+  ]
+ },
+ "recommend": {
+  "status": 200,
+  "body": {
+   "request_id": "R00001",
+   "clock": "13:25",
+   "current": {
+    "outlet_id": "O068",
+    "name": "The Good Bowl",
+    "load": 7.92,
+    "status": "overloaded",
+    "eta_min": 177.0,
+    "price": 239.0
+   },
+   "options": [
+    {
+     "outlet_id": "O033",
+     "name": "KFC",
+     "area": "Chromepet",
+     "dishes": [
+      {
+       "dish_id": "D02141",
+       "name": "Smoky Red Grilled Chicken - 2 pc",
+       "price": 248.57
+      }
+     ],
+     "similarity": 0.6,
+     "price": 249.0,
+     "price_diff": 10.0,
+     "rating": 4.0,
+     "eta_min": 24.0,
+     "saving_min": 153.0,
+     "load_after": 0.57,
+     "incentive": "Free delivery",
+     "score": 0.681,
+     "distance_km": null
+    }
+   ],
+   "should_switch": true,
+   "reason": "Kitchen is overloaded, similar faster options found.",
+   "coordinate_mode": "synthetic"
+  }
+ },
+ "menu": {
+  "status": 200,
+  "body": [
+   {
+    "dish_id": "D05929",
+    "name": "Barbeque Chicken Mini Rice Bowl",
+    "price_inr": 239.0,
+    "rating": "",
+    "diet_used": "non-veg",
+    "weight": 4,
+    "prep_min": 22
+   },
+   {
+    "dish_id": "D05930",
+    "name": "Barbeque Chicken Rice Bowl",
+    "price_inr": 359.0,
+    "rating": 4.5,
+    "diet_used": "non-veg",
+    "weight": 4,
+    "prep_min": 22
+   }
+  ]
+ },
+ "feedback_accept": {
+  "status": 200,
+  "body": {
+   "order_id": "A00001",
+   "outlet_id": "O033",
+   "dish_ids": [
+    "D02141"
+   ],
+   "customer_area": "Chromepet",
+   "eta_min": 24.0,
+   "placed_at": 805.0,
+   "weight": 4.0,
+   "prep": 22.0,
+   "price": 248.57,
+   "load_at_placement": 0.5048682013238339,
+   "start": 805.0,
+   "ready": 827.0,
+   "rider_arrival": 816.0,
+   "pickup": 827.0,
+   "delivered": 829.0,
+   "kitchen_wait": 0.0,
+   "rider_wait": 11.0,
+   "food_wait": 0.0,
+   "cook_min": 22.0,
+   "switched": true,
+   "from_outlet": "O068",
+   "request_id": "R00001",
+   "est_saving_min": 153.0,
+   "request_status": "COMPLETED",
+   "decision": "ACCEPTED"
+  }
+ },
+ "feedback_duplicate": {
+  "status": 409,
+  "body": {
+   "detail": "request R00001 was already COMPLETED (order A00001)",
+   "code": "already_processed"
+  }
+ },
+ "feedback_unknown": {
+  "status": 404,
+  "body": {
+   "detail": "unknown request_id R99999",
+   "code": "unknown_request"
+  }
+ },
+ "metrics": {
+  "status": 200,
+  "body": {
+   "requests": 1,
+   "suggested": 1,
+   "accepted": 1,
+   "rejected": 0,
+   "est_saved_min": 153.0,
+   "completed": 1,
+   "switch_rate_pct_of_suggestions": 100.0,
+   "orders_placed": 2598,
+   "overloaded_outlets_now": 25
+  }
+ },
+ "queue": {
+  "status": 200,
+  "body": {
+   "outlet_id": "O068",
+   "clock": "13:25",
+   "orders": [
+    {
+     "order_id": "S01598",
+     "priority": 1.0,
+     "start_cooking_by": 805.0,
+     "prep": 25.0,
+     "rider_arrival": 772.804396778311,
+     "placed_at": 762.8881877740127,
+     "fifo_rank": 21,
+     "waiting_min": 42.1
+    },
+    {
+     "order_id": "S00958",
+     "priority": 0.982,
+     "start_cooking_by": 805.0,
+     "prep": 22.0,
+     "rider_arrival": 745.8212228063355,
+     "placed_at": 732.8017710871997,
+     "fifo_rank": 1,
+     "waiting_min": 72.2
+    }
+   ]
+  }
+ },
+ "search": {
+  "status": 200,
+  "body": [
+   {
+    "dish_id": "D00139",
+    "outlet_id": "O007",
+    "name": "Chicken 65 Biryani",
+    "price_inr": 395.0,
+    "diet_used": "non-veg"
+   },
+   {
+    "dish_id": "D00313",
+    "outlet_id": "O009",
+    "name": "Andhra Mutton Biryani Thali with Kebabs(Andhra Mutton Thali)",
+    "price_inr": 489.0,
+    "diet_used": "non-veg"
+   }
+  ]
+ },
+ "forecast_metrics": {
+  "status": 200,
+  "body": {
+   "train_days": "0-20",
+   "test_days": "21-27",
+   "train_rows": 89208,
+   "test_rows": 29736,
+   "mae_model": 8.252,
+   "mae_baseline_last30": 12.239,
+   "mae_baseline_same_time_mean": 8.556,
+   "r2_model": 0.725,
+   "r2_baseline_last30": 0.376,
+   "r2_baseline_same_time_mean": 0.696,
+   "note": "Trained and tested on SIMULATED order history: this does not establish real-world accuracy.",
+   "model_info": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "python": "3.12.3",
+    "features": [
+     "w0",
+     "w1",
+     "w2",
+     "w3",
+     "sum2",
+     "sum4",
+     "hour",
+     "hsin",
+     "hcos",
+     "dow",
+     "weekend",
+     "rain",
+     "event",
+     "capacity",
+     "rho"
+    ],
+    "seed": 42,
+    "trained_at": "2026-12-16T03:29:12+00:00"
+   }
+  }
+ },
+ "validation_error": {
+  "status": 422,
+  "body": {
+   "detail": [
+    {
+     "type": "value_error",
+     "loc": [
+      "body",
+      "start"
+     ],
+     "msg": "Value error, time must be HH:MM in 24-hour format, e.g. 11:30"
+    }
+   ]
+  }
+ }
+}

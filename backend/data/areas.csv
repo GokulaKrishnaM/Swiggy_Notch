@@ -1,0 +1,37 @@
+area,lat,lon,riders_base,coord_source,synthetic_coords
+Aerohub,13.01631,80.23226,7,synthetic,True
+Aerohub East Mall,13.05413,80.20791,10,synthetic,True
+Anna Nagar,13.03778,80.26264,3,synthetic,True
+Arekere,12.95432,80.2494,6,synthetic,True
+Bhaikadai,13.11526,80.21484,10,synthetic,True
+Chennai (area not given),13.12923,80.18134,5,synthetic,True
+Chromepet,12.97805,80.25961,4,synthetic,True
+Egattur,13.06081,80.2015,6,synthetic,True
+Guindy Kathipara Bridge,12.97172,80.28242,7,synthetic,True
+Kancheepuram,13.08445,80.19892,8,synthetic,True
+Karapakkam,13.00625,80.18473,5,synthetic,True
+Keelkattalai,13.08188,80.26973,10,synthetic,True
+Kilpauk,13.0954,80.18839,7,synthetic,True
+Kodungaiyur,13.10373,80.19151,5,synthetic,True
+Medavakkam,12.97155,80.24193,10,synthetic,True
+Muthamzhil Nagar,13.1332,80.27495,10,synthetic,True
+Nanganallur,12.99604,80.19357,6,synthetic,True
+Navalur,12.95748,80.20724,3,synthetic,True
+Nazarathpettai,13.06097,80.26329,7,synthetic,True
+Nehru Nagar,13.02418,80.28662,7,synthetic,True
+Nungambakkam,13.11596,80.23009,4,synthetic,True
+Pallavaram,13.11165,80.18727,8,synthetic,True
+Pammal,13.01343,80.17167,9,synthetic,True
+Perambur,13.14058,80.19756,3,synthetic,True
+Pidarithangal,13.00818,80.18582,8,synthetic,True
+Poonamallee,13.05301,80.25132,4,synthetic,True
+Porur,13.00119,80.18462,8,synthetic,True
+Ramapuram,13.13721,80.23076,6,synthetic,True
+Siruseri,12.98292,80.25331,3,synthetic,True
+Sriperumbudur,12.95898,80.23973,10,synthetic,True
+Thandalam,13.03702,80.19397,4,synthetic,True
+Thirumazhisai,13.14848,80.26649,7,synthetic,True
+Thoraipakkam,13.12834,80.25585,4,synthetic,True
+Thyagaraya Nagar,13.09972,80.25868,10,synthetic,True
+Tondiarpet,13.12816,80.18573,8,synthetic,True
+Velachery,13.12869,80.18485,9,synthetic,True

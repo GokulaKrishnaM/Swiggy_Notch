@@ -1,0 +1,271 @@
+{
+  "note": "SIMULATION results: not evidence of real-world performance.",
+  "willing_default": 0.7,
+  "coordinate_mode": "synthetic",
+  "scenarios": {
+    "stress": {
+      "orders": 4878,
+      "without": {
+        "orders": 4878,
+        "avg_delivery_min": 61.2,
+        "p90_delivery_min": 112.2,
+        "late_over_45_pct": 61.0,
+        "avg_rider_wait_min": 26.9,
+        "avg_kitchen_wait_min": 17.1,
+        "overload_events": 1949
+      },
+      "with_system": {
+        "orders": 4878,
+        "avg_delivery_min": 45.7,
+        "p90_delivery_min": 67.3,
+        "late_over_45_pct": 50.9,
+        "avg_rider_wait_min": 12.7,
+        "avg_kitchen_wait_min": 3.0,
+        "overload_events": 1237
+      },
+      "switch_rate_pct": 11.3,
+      "suggestions": {
+        "suggested": 1226,
+        "accepted": 551,
+        "rejected": 675
+      },
+      "estimated_saved_min_total": 18168.0,
+      "estimated_saved_min_per_accepted": 33.0,
+      "realized_saved_min_per_switched_order": 78.0,
+      "realized_avg_improvement_all_orders_min": 15.5
+    },
+    "normal": {
+      "orders": 3933,
+      "without": {
+        "orders": 3933,
+        "avg_delivery_min": 43.3,
+        "p90_delivery_min": 64.8,
+        "late_over_45_pct": 43.2,
+        "avg_rider_wait_min": 15.4,
+        "avg_kitchen_wait_min": 3.4,
+        "overload_events": 1050
+      },
+      "with_system": {
+        "orders": 3933,
+        "avg_delivery_min": 39.3,
+        "p90_delivery_min": 57.9,
+        "late_over_45_pct": 35.0,
+        "avg_rider_wait_min": 12.3,
+        "avg_kitchen_wait_min": 0.4,
+        "overload_events": 634
+      },
+      "switch_rate_pct": 6.0,
+      "suggestions": {
+        "suggested": 564,
+        "accepted": 236,
+        "rejected": 328
+      },
+      "estimated_saved_min_total": 4903.8,
+      "estimated_saved_min_per_accepted": 20.8,
+      "realized_saved_min_per_switched_order": 31.2,
+      "realized_avg_improvement_all_orders_min": 4.0
+    },
+    "light": {
+      "orders": 1932,
+      "without": {
+        "orders": 1932,
+        "avg_delivery_min": 40.9,
+        "p90_delivery_min": 58.5,
+        "late_over_45_pct": 36.8,
+        "avg_rider_wait_min": 12.4,
+        "avg_kitchen_wait_min": 0.2,
+        "overload_events": 227
+      },
+      "with_system": {
+        "orders": 1932,
+        "avg_delivery_min": 40.0,
+        "p90_delivery_min": 57.4,
+        "late_over_45_pct": 34.9,
+        "avg_rider_wait_min": 12.2,
+        "avg_kitchen_wait_min": 0.0,
+        "overload_events": 141
+      },
+      "switch_rate_pct": 3.1,
+      "suggestions": {
+        "suggested": 136,
+        "accepted": 59,
+        "rejected": 77
+      },
+      "estimated_saved_min_total": 1267.3,
+      "estimated_saved_min_per_accepted": 21.5,
+      "realized_saved_min_per_switched_order": 22.9,
+      "realized_avg_improvement_all_orders_min": 0.9
+    }
+  },
+  "queue_policies": {
+    "light (<3 min wait)": {
+      "outlets": 55,
+      "orders_per_outlet": 14.9,
+      "fifo": {
+        "avg_queue_wait": 0.13,
+        "p90_queue_wait": 0.47,
+        "max_queue_wait": 1.02,
+        "avg_pickup_delay": 20.63,
+        "p90_pickup_delay": 31.36,
+        "fairness_jain": 0.77,
+        "overtaken_pct": 0.0
+      },
+      "priority": {
+        "avg_queue_wait": 0.13,
+        "p90_queue_wait": 0.45,
+        "max_queue_wait": 1.05,
+        "avg_pickup_delay": 20.63,
+        "p90_pickup_delay": 31.37,
+        "fairness_jain": 0.76,
+        "overtaken_pct": 0.69
+      },
+      "priority_guarded": {
+        "avg_queue_wait": 0.13,
+        "p90_queue_wait": 0.45,
+        "max_queue_wait": 1.05,
+        "avg_pickup_delay": 20.63,
+        "p90_pickup_delay": 31.37,
+        "fairness_jain": 0.76,
+        "overtaken_pct": 0.69
+      },
+      "spt": {
+        "avg_queue_wait": 0.13,
+        "p90_queue_wait": 0.36,
+        "max_queue_wait": 1.27,
+        "avg_pickup_delay": 20.63,
+        "p90_pickup_delay": 31.4,
+        "fairness_jain": 0.76,
+        "overtaken_pct": 0.51
+      }
+    },
+    "moderate (3-10)": {
+      "outlets": 4,
+      "orders_per_outlet": 26.8,
+      "fifo": {
+        "avg_queue_wait": 2.07,
+        "p90_queue_wait": 6.12,
+        "max_queue_wait": 8.62,
+        "avg_pickup_delay": 21.7,
+        "p90_pickup_delay": 34.12,
+        "fairness_jain": 0.32,
+        "overtaken_pct": 0.0
+      },
+      "priority": {
+        "avg_queue_wait": 2.15,
+        "p90_queue_wait": 6.31,
+        "max_queue_wait": 9.5,
+        "avg_pickup_delay": 21.77,
+        "p90_pickup_delay": 33.77,
+        "fairness_jain": 0.31,
+        "overtaken_pct": 6.47
+      },
+      "priority_guarded": {
+        "avg_queue_wait": 2.15,
+        "p90_queue_wait": 6.31,
+        "max_queue_wait": 9.5,
+        "avg_pickup_delay": 21.77,
+        "p90_pickup_delay": 33.77,
+        "fairness_jain": 0.31,
+        "overtaken_pct": 6.47
+      },
+      "spt": {
+        "avg_queue_wait": 2.01,
+        "p90_queue_wait": 6.3,
+        "max_queue_wait": 11.85,
+        "avg_pickup_delay": 21.66,
+        "p90_pickup_delay": 33.66,
+        "fairness_jain": 0.25,
+        "overtaken_pct": 13.32
+      }
+    },
+    "heavy (>10)": {
+      "outlets": 10,
+      "orders_per_outlet": 56.5,
+      "fifo": {
+        "avg_queue_wait": 27.35,
+        "p90_queue_wait": 52.14,
+        "max_queue_wait": 60.42,
+        "avg_pickup_delay": 48.52,
+        "p90_pickup_delay": 75.86,
+        "fairness_jain": 0.64,
+        "overtaken_pct": 0.0
+      },
+      "priority": {
+        "avg_queue_wait": 30.03,
+        "p90_queue_wait": 66.85,
+        "max_queue_wait": 73.65,
+        "avg_pickup_delay": 51.21,
+        "p90_pickup_delay": 83.12,
+        "fairness_jain": 0.6,
+        "overtaken_pct": 35.46
+      },
+      "priority_guarded": {
+        "avg_queue_wait": 27.55,
+        "p90_queue_wait": 52.97,
+        "max_queue_wait": 60.87,
+        "avg_pickup_delay": 48.73,
+        "p90_pickup_delay": 75.52,
+        "fairness_jain": 0.64,
+        "overtaken_pct": 13.54
+      },
+      "spt": {
+        "avg_queue_wait": 22.63,
+        "p90_queue_wait": 54.96,
+        "max_queue_wait": 79.71,
+        "avg_pickup_delay": 43.84,
+        "p90_pickup_delay": 82.82,
+        "fairness_jain": 0.43,
+        "overtaken_pct": 46.63
+      }
+    },
+    "outlets_where_priority_beats_fifo_on_avg_pickup_delay": "1/69",
+    "outlets_where_guarded_beats_fifo_on_avg_pickup_delay": "1/69",
+    "ablation_heavy_kitchens": {
+      "fifo": {
+        "avg_pickup_delay": 48.52,
+        "p90_pickup_delay": 75.86,
+        "max_queue_wait": 60.42,
+        "overtaken_pct": 0.0
+      },
+      "priority (current)": {
+        "avg_pickup_delay": 51.21,
+        "p90_pickup_delay": 83.12,
+        "max_queue_wait": 73.65,
+        "overtaken_pct": 35.46
+      },
+      "priority without prep term": {
+        "avg_pickup_delay": 48.54,
+        "p90_pickup_delay": 75.48,
+        "max_queue_wait": 60.17,
+        "overtaken_pct": 5.73
+      },
+      "wait term only": {
+        "avg_pickup_delay": 48.52,
+        "p90_pickup_delay": 75.86,
+        "max_queue_wait": 60.42,
+        "overtaken_pct": 0.0
+      },
+      "shortest-prep-first (reference)": {
+        "avg_pickup_delay": 43.84,
+        "p90_pickup_delay": 82.82,
+        "max_queue_wait": 79.71,
+        "overtaken_pct": 46.63
+      }
+    },
+    "share_of_heavy_orders_with_saturated_wait_term_pct": 66.0
+  },
+  "sensitivity_stress_willing": {
+    "0.3": {
+      "avg_delivery_without": 61.2,
+      "avg_delivery_with": 52.0,
+      "switch_rate_pct": 5.9,
+      "realized_avg_improvement_all_orders_min": 9.1
+    },
+    "1.0": {
+      "avg_delivery_without": 61.2,
+      "avg_delivery_with": 43.8,
+      "switch_rate_pct": 13.9,
+      "realized_avg_improvement_all_orders_min": 17.4
+    }
+  }
+}

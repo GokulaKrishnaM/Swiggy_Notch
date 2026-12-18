@@ -1,0 +1,417 @@
+{
+ "start": {
+  "session_id": "fQxLVt0-NF6Jn4HH_PMCGO0vFn67K2ir",
+  "state": "active",
+  "expires_in_s": 900,
+  "customer_area": "Chromepet",
+  "preference": "speed",
+  "created_at": "2026-12-16T16:11:46.458990+00:00"
+ },
+ "observation_request": {
+  "restaurant_name": "THE GOOD BOWL",
+  "area": "Chromepet",
+  "observed_at": "2026-12-16T16:11:46.459401+00:00",
+  "ocr_confidence": 0.93,
+  "rating": 4.2,
+  "dishes": [
+   {
+    "name": "Barbeque Chicken Mini Rice Bowl",
+    "price": 239.0
+   },
+   {
+    "name": "Barbeque Chicken Rice Bowl",
+    "price": 359.0
+   },
+   {
+    "name": "Bhuna Chicken Rice Bowl",
+    "price": 359.0
+   }
+  ]
+ },
+ "observation_response": {
+  "session_id": "fQxLVt0-NF6Jn4HH_PMCGO0vFn67K2ir",
+  "sequence": 1,
+  "observation_status": "processed",
+  "current_restaurant": {
+   "outlet_id": "O068",
+   "name": "The Good Bowl",
+   "area": "Chromepet",
+   "since_sequence": 1
+  },
+  "analysis_clock": "13:20",
+  "sources": {
+   "observed": "text the companion extracted from the user's screen (never images)",
+   "dataset": "restaurant and menu tables (menu data is real, scraped; capacity is simulated)",
+   "simulated": "kitchen workload from the simulation model at the simulated clock",
+   "ml_prediction": "demand forecast model trained on simulated history"
+  },
+  "coordinate_mode": "synthetic",
+  "restaurant_changed": true,
+  "observed": {
+   "source": "observed",
+   "restaurant_name": "THE GOOD BOWL",
+   "area": "Chromepet",
+   "rating": 4.2,
+   "observed_at": "2026-12-16T16:11:46.459401+00:00",
+   "ocr_confidence": 0.93,
+   "dishes": [
+    {
+     "name": "Barbeque Chicken Mini Rice Bowl",
+     "price": 239.0,
+     "diet_marker": null
+    },
+    {
+     "name": "Barbeque Chicken Rice Bowl",
+     "price": 359.0,
+     "diet_marker": null
+    },
+    {
+     "name": "Bhuna Chicken Rice Bowl",
+     "price": 359.0,
+     "diet_marker": null
+    }
+   ]
+  },
+  "restaurant": {
+   "source": "dataset",
+   "identified": true,
+   "status": "matched",
+   "outlet_id": "O068",
+   "name": "The Good Bowl",
+   "brand": "The Good Bowl",
+   "area": "Chromepet",
+   "match_score": 1.0,
+   "match_confidence": 0.965,
+   "ocr_confidence": 0.93,
+   "basis": "visible_area",
+   "closest": [
+    {
+     "name": "The Good Bowl",
+     "score": 1.0
+    },
+    {
+     "name": "Big Bowl",
+     "score": 0.625
+    },
+    {
+     "name": "Olio - The Wood Fired Pizzeria",
+     "score": 0.259
+    }
+   ],
+   "candidates": null,
+   "message": "Identified from the dataset (visible area).",
+   "rating_check": {
+    "observed": 4.2,
+    "dataset_average": 4.44,
+    "consistent": true
+   }
+  },
+  "dishes": {
+   "source": "dataset",
+   "matched": [
+    {
+     "observed_name": "Barbeque Chicken Mini Rice Bowl",
+     "observed_price": 239.0,
+     "dish_id": "D05929",
+     "name": "Barbeque Chicken Mini Rice Bowl",
+     "price": 239.0,
+     "diet": "non-veg",
+     "confidence": 1.0,
+     "observed_diet_marker": null
+    },
+    {
+     "observed_name": "Barbeque Chicken Rice Bowl",
+     "observed_price": 359.0,
+     "dish_id": "D05930",
+     "name": "Barbeque Chicken Rice Bowl",
+     "price": 359.0,
+     "diet": "non-veg",
+     "confidence": 1.0,
+     "observed_diet_marker": null
+    },
+    {
+     "observed_name": "Bhuna Chicken Rice Bowl",
+     "observed_price": 359.0,
+     "dish_id": "D05931",
+     "name": "Bhuna Chicken Rice Bowl",
+     "price": 359.0,
+     "diet": "non-veg",
+     "confidence": 1.0,
+     "observed_diet_marker": null
+    }
+   ],
+   "ambiguous": [],
+   "unmatched": [],
+   "observed_count": 3,
+   "matched_count": 3
+  },
+  "congestion": {
+   "level": "overloaded",
+   "overloaded": true,
+   "clock": "13:20",
+   "simulated": {
+    "source": "simulated",
+    "load": 6.97,
+    "pending_work_units": 276.9,
+    "kitchen_wait_min": 125.4,
+    "capacity_units_per_15min": 29,
+    "estimated_delivery_min_for_visible_dishes": 178.6
+   },
+   "ml_prediction": {
+    "source": "ml_prediction",
+    "predicted_demand_next_30min_units": 127.1,
+    "predicted_demand_vs_30min_capacity": 2.19,
+    "model": "gradient_boosting_forecast"
+   },
+   "thresholds": {
+    "busy": 0.7,
+    "overloaded": 1.0,
+    "safe_alternative_load": 0.8,
+    "min_saving_min": 8.0
+   },
+   "note": "Workload is simulated; it is not the real kitchen state of the restaurant."
+  },
+  "recommendation": {
+   "source": "simulated + dataset similarity",
+   "status": "alternatives_found",
+   "switch_recommended": true,
+   "alternatives": [
+    {
+     "rank": 1,
+     "outlet_id": "O064",
+     "name": "Ss Hyderabad Biryani",
+     "area": "Sriperumbudur",
+     "similarity": 0.59,
+     "dish_pairs": [
+      {
+       "visible_dish": "Barbeque Chicken Mini Rice Bowl",
+       "alternative_dish": "Bbq Chicken",
+       "similarity": 0.59,
+       "diet": "non-veg"
+      },
+      {
+       "visible_dish": "Barbeque Chicken Rice Bowl",
+       "alternative_dish": "Bbq Chicken",
+       "similarity": 0.63,
+       "diet": "non-veg"
+      },
+      {
+       "visible_dish": "Bhuna Chicken Rice Bowl",
+       "alternative_dish": "Chicken Fried Rice",
+       "similarity": 0.55,
+       "diet": "non-veg"
+      }
+     ],
+     "estimated_delivery_min": 70.9,
+     "estimated_saving_min": 107.7,
+     "kitchen_wait_min": 0.0,
+     "load_after_order": 0.68,
+     "price_difference": 33.0,
+     "rating": 4.5,
+     "incentive": "Free delivery",
+     "distance_km": null,
+     "reasons": [
+      "Similar dishes: 'Barbeque Chicken Mini Rice Bowl' -> 'Bbq Chicken' (0.59); 'Barbeque Chicken Rice Bowl' -> 'Bbq Chicken' (0.63); 'Bhuna Chicken Rice Bowl' -> 'Chicken Fried Rice' (0.55)",
+      "Estimated delivery 70.9 min versus 178.6 min at The Good Bowl: saves about 107.7 min (simulated).",
+      "Its kitchen would be at load 0.68 after this order, below the safe limit 0.8; kitchen wait now 0.0 min.",
+      "Price differs by Rs +33."
+     ]
+    },
+    {
+     "rank": 2,
+     "outlet_id": "O071",
+     "name": "Wow! China",
+     "area": "Chromepet",
+     "similarity": 0.4,
+     "dish_pairs": [
+      {
+       "visible_dish": "Barbeque Chicken Mini Rice Bowl",
+       "alternative_dish": "Chicken Manchow Soup",
+       "similarity": 0.33,
+       "diet": "non-veg"
+      },
+      {
+       "visible_dish": "Barbeque Chicken Rice Bowl",
+       "alternative_dish": "Dragon Chicken",
+       "similarity": 0.34,
+       "diet": "non-veg"
+      },
+      {
+       "visible_dish": "Bhuna Chicken Rice Bowl",
+       "alternative_dish": "Chicken Thali - Veg Fried Rice with Chicken Manchurian",
+       "similarity": 0.53,
+       "diet": "non-veg"
+      }
+     ],
+     "estimated_delivery_min": 40.6,
+     "estimated_saving_min": 138.0,
+     "kitchen_wait_min": 0.0,
+     "load_after_order": 0.53,
+     "price_difference": 12.0,
+     "rating": 3.4,
+     "incentive": "Free delivery",
+     "distance_km": null,
+     "reasons": [
+      "Similar dishes: 'Barbeque Chicken Mini Rice Bowl' -> 'Chicken Manchow Soup' (0.33); 'Barbeque Chicken Rice Bowl' -> 'Dragon Chicken' (0.34); 'Bhuna Chicken Rice Bowl' -> 'Chicken Thali - Veg Fried Rice with Chicken Manchurian' (0.53)",
+      "Estimated delivery 40.6 min versus 178.6 min at The Good Bowl: saves about 138.0 min (simulated).",
+      "Its kitchen would be at load 0.53 after this order, below the safe limit 0.8; kitchen wait now 0.0 min.",
+      "Price differs by Rs +12."
+     ]
+    },
+    {
+     "rank": 3,
+     "outlet_id": "O024",
+     "name": "Faasos' Signature Wraps & Rolls",
+     "area": "Navalur",
+     "similarity": 0.41,
+     "dish_pairs": [
+      {
+       "visible_dish": "Barbeque Chicken Mini Rice Bowl",
+       "alternative_dish": "Baked Chicken Tikka Pizza Wrap",
+       "similarity": 0.46,
+       "diet": "non-veg"
+      },
+      {
+       "visible_dish": "Barbeque Chicken Rice Bowl",
+       "alternative_dish": "Baked Chicken Tikka Pizza Wrap",
+       "similarity": 0.43,
+       "diet": "non-veg"
+      },
+      {
+       "visible_dish": "Bhuna Chicken Rice Bowl",
+       "alternative_dish": "Zaikedar Mutton Bhuna Wrap",
+       "similarity": 0.33,
+       "diet": "non-veg"
+      }
+     ],
+     "estimated_delivery_min": 82.6,
+     "estimated_saving_min": 96.0,
+     "kitchen_wait_min": 0.0,
+     "load_after_order": 0.42,
+     "price_difference": -90.0,
+     "rating": 4.5,
+     "incentive": "Free delivery",
+     "distance_km": null,
+     "reasons": [
+      "Similar dishes: 'Barbeque Chicken Mini Rice Bowl' -> 'Baked Chicken Tikka Pizza Wrap' (0.46); 'Barbeque Chicken Rice Bowl' -> 'Baked Chicken Tikka Pizza Wrap' (0.43); 'Bhuna Chicken Rice Bowl' -> 'Zaikedar Mutton Bhuna Wrap' (0.33)",
+      "Estimated delivery 82.6 min versus 178.6 min at The Good Bowl: saves about 96.0 min (simulated).",
+      "Its kitchen would be at load 0.42 after this order, below the safe limit 0.8; kitchen wait now 0.0 min.",
+      "Price differs by Rs -90."
+     ]
+    }
+   ],
+   "basis": "all matched dishes",
+   "reasons": [
+    "The Good Bowl is overloaded (simulated load 6.97, kitchen wait about 125 min).",
+    "3 similar, less busy restaurant(s) found (basis: all matched dishes)."
+   ]
+  },
+  "warnings": []
+ },
+ "unknown_restaurant": {
+  "session_id": "fQxLVt0-NF6Jn4HH_PMCGO0vFn67K2ir",
+  "sequence": 2,
+  "observation_status": "processed",
+  "current_restaurant": {
+   "outlet_id": "O068",
+   "name": "The Good Bowl",
+   "area": "Chromepet",
+   "since_sequence": 1
+  },
+  "analysis_clock": "13:20",
+  "sources": {
+   "observed": "text the companion extracted from the user's screen (never images)",
+   "dataset": "restaurant and menu tables (menu data is real, scraped; capacity is simulated)",
+   "simulated": "kitchen workload from the simulation model at the simulated clock",
+   "ml_prediction": "demand forecast model trained on simulated history"
+  },
+  "coordinate_mode": "synthetic",
+  "restaurant_changed": false,
+  "observed": {
+   "source": "observed",
+   "restaurant_name": "Zzzz Qqq",
+   "area": null,
+   "rating": null,
+   "observed_at": "2026-12-16T16:11:46.544044+00:00",
+   "ocr_confidence": 0.9,
+   "dishes": []
+  },
+  "restaurant": {
+   "source": "dataset",
+   "identified": false,
+   "status": "unknown",
+   "outlet_id": null,
+   "name": null,
+   "brand": null,
+   "area": null,
+   "match_score": 0.208,
+   "match_confidence": null,
+   "ocr_confidence": 0.9,
+   "basis": null,
+   "closest": [
+    {
+     "name": "Pizza Hut",
+     "score": 0.208
+    },
+    {
+     "name": "Domino's Pizza",
+     "score": 0.143
+    },
+    {
+     "name": "Oven Story Pizza",
+     "score": 0.126
+    }
+   ],
+   "candidates": null,
+   "message": "This restaurant cannot be identified: nothing in the dataset resembles it."
+  },
+  "dishes": null,
+  "congestion": null,
+  "recommendation": {
+   "source": "simulated + dataset",
+   "status": "restaurant_not_identified",
+   "switch_recommended": false,
+   "alternatives": [],
+   "reasons": [
+    "The restaurant was not identified, so no analysis or recommendation was made."
+   ]
+  },
+  "warnings": []
+ },
+ "rejected_screenshot": {
+  "detail": [
+   {
+    "type": "value_error",
+    "loc": [
+     "body"
+    ],
+    "msg": "Value error, raw screen content is not accepted (screenshot): send only the structured fields",
+    "input": {
+     "restaurant_name": "THE GOOD BOWL",
+     "area": "Chromepet",
+     "observed_at": "2026-12-16T16:11:46.459401+00:00",
+     "ocr_confidence": 0.93,
+     "rating": 4.2,
+     "dishes": [
+      {
+       "name": "Barbeque Chicken Mini Rice Bowl",
+       "price": 239.0
+      },
+      {
+       "name": "Barbeque Chicken Rice Bowl",
+       "price": 359.0
+      },
+      {
+       "name": "Bhuna Chicken Rice Bowl",
+       "price": 359.0
+      }
+     ],
+     "screenshot": "AAAA"
+    },
+    "ctx": {
+     "error": {}
+    }
+   }
+  ]
+ }
+}

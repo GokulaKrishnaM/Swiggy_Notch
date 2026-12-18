@@ -1,0 +1,8 @@
+{
+  "train_rows": 83160,
+  "test_rows": 27720,
+  "mae_model": 8.488,
+  "mae_baseline_last30": 12.597,
+  "r2_model": 0.72,
+  "r2_baseline_last30": 0.365
+}
