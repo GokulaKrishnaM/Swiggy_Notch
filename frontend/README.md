@@ -1,4 +1,4 @@
-# swiggy_load_switch
+# swiggy_notch
 
 A new Flutter project.
 
