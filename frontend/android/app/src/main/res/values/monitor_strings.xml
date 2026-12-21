@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="monitor_label">Ittadakimasu – Swiggy monitor</string>
+    <string name="monitor_description">Reads only restaurant names, dish names, prices, ratings and veg markers while the Swiggy app is open, to warn you when the kitchen is overloaded. No screenshots, no personal data.</string>
+</resources>
